@@ -5,8 +5,8 @@ import wave
 # Converts .h 8bit 8kHz sampled C array audio file into .wav
 
 # === CONFIG ===
-H_FILE = "txaudio.h"
-OUT_WAV = "txaudio.wav"
+H_FILE = "txaudio.sh"
+OUT_WAV = "example.wav"
 SAMPLE_RATE = 8000       # Set to your actual rate
 IS_UNSIGNED_8BIT = True     # True if array is uint8_t (0–255)
 
